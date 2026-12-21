@@ -1,4 +1,4 @@
-FROM n8nio/runners:3.5.8
+FROM n8nio/runners:3.6.8
 
 USER root
 
